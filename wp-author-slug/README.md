@@ -5,7 +5,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Requires at least: 4.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 7
+Stable tag: 8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,6 +46,9 @@ are supported: with one of those active, author slugs are transliterated as well
 
 
 ## Changelog
+
+### 8
+* Fixed the Donate link on the Plugins screen not being translated.
 
 ### 7
 * New users now get an author slug from their display name, also when they’re created on the Add User screen, through the REST API, or by other plugins.
@@ -105,4 +108,6 @@ are supported: with one of those active, author slugs are transliterated as well
 
 
 ## Upgrade Notice
-Author slugs now follow display names no matter how users are created or changed. Requires WordPress 4.9 and PHP 7.4.
+
+### 8
+Fixes the Donate link on the Plugins screen not being translated.

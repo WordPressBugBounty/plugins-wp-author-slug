@@ -3,7 +3,7 @@
  * Plugin Name: WP Author Slug
  * Plugin URI:  http://en.wp.obenland.it/wp-author-slug/?utm_source=wordpress&utm_medium=plugin&utm_campaign=wp-author-slug
  * Description: Rewrites the author url to NOT display the username but the display name
- * Version:     7
+ * Version:     8
  * Author:      Konstantin Obenland
  * Author URI:  http://en.wp.obenland.it/?utm_source=wordpress&utm_medium=plugin&utm_campaign=wp-author-slug
  * Text Domain: wp-author-slug
@@ -15,10 +15,7 @@
  * @package wp-author-slug
  */
 
-if ( ! class_exists( 'Obenland_Wp_Plugins_V5' ) ) {
-	require_once 'class-obenland-wp-plugins-v5.php';
-}
-
+// Not on plugins_loaded, which has already passed when WordPress activates the plugin.
 require_once 'class-obenland-wp-author-slug.php';
 Obenland_Wp_Author_Slug::get_instance();
 
